@@ -1,0 +1,10 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<DataTable Interval="1000" DeviceType="西门子S7">
+  <DataTableItem Name="设备代号" Address="DB1.DBW0" DataTypeCode="short" Value="1" />
+  <DataTableItem Name="工件类型" Address="DB1.DBW2" DataTypeCode="short" Value="2" />
+  <DataTableItem Name="拧紧基准值" Address="DB1.DBD4" DataTypeCode="float" Value="85.5" />
+  <DataTableItem Name="当前拧紧值" Address="DB1.DBD8" DataTypeCode="float" Value="86.2" />
+  <DataTableItem Name="加工节拍" Address="M100" DataTypeCode="short" Value="90" />
+  <DataTableItem Name="工件总状态" Address="DB1.DBX4.0" DataTypeCode="bool" Value="1" />
+  <DataTableItem Name="工件主条码" Address="DB1.DBB20" DataTypeCode="string" Length="16" StringEncoding="ASCII" Value="AY500Q7123X0P8" />
+</DataTable>

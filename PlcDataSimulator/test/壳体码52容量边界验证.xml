@@ -1,0 +1,6 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<DataTable Interval="1000" DeviceType="三菱MC">
+  <DataTableItem Name="工件主条码满32" Address="D10200" DataTypeCode="string" Length="32" StringEncoding="ASCII" Value="SS200TM05AB015012345678901234567" />
+  <DataTableItem Name="壳体码满52" Address="D10216" DataTypeCode="string" Length="52" StringEncoding="ASCII" Value="SXD26BE3100531P21750856-001ABCDEFGHIJKLMNOPQRSTUVWXY" />
+  <DataTableItem Name="边界探针D10242" Address="D10242" DataTypeCode="short" Value="" />
+</DataTable>

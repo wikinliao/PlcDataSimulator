@@ -1,0 +1,9 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<DataTable Interval="1000" DeviceType="ModbusTCP">
+  <DataTableItem Name="设备代号" Address="0" DataTypeCode="short" Value="1" />
+  <DataTableItem Name="工件类型" Address="1" DataTypeCode="short" Value="2" />
+  <DataTableItem Name="拧紧基准值" Address="2" DataTypeCode="float" Value="85.5" />
+  <DataTableItem Name="当前拧紧值" Address="4" DataTypeCode="float" Value="86.2" />
+  <DataTableItem Name="工件总状态" Address="6" DataTypeCode="ushort" Value="2" />
+  <DataTableItem Name="工件主条码" Address="10" DataTypeCode="string" Length="8" StringEncoding="ASCII" Value="TEST1234" />
+</DataTable>

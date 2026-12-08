@@ -1,0 +1,7 @@
+# 编译产物与 VS 缓存
+bin/
+obj/
+.vs/
+*.user
+*.suo
+*.log

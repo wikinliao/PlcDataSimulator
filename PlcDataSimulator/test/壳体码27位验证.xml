@@ -1,0 +1,5 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<DataTable Interval="1000" DeviceType="三菱MC">
+  <DataTableItem Name="壳体码27位验证" Address="D10216" DataTypeCode="string" Length="28" StringEncoding="ASCII" Value="SXD26BE3100531P21750856-001" />
+  <DataTableItem Name="工件主条码" Address="D10200" DataTypeCode="string" Length="16" StringEncoding="ASCII" Value="SS200TM05AB015" />
+</DataTable>
